@@ -86,3 +86,4 @@ This page allows deep analysis of a specific job role, including:
 This dashboard showcases how Power BI can transform raw job posting data into a powerful tool for career analysis. It enables users to explore trends, compare salaries, and drill into specific roles to make informed career decisions.
 
 ---
+
